@@ -1,0 +1,1 @@
+ccboard is a pre-release. macOS is tested by hand; the Linux and Windows builds are untested. Found a problem? [Open an issue](https://github.com/faburry23/ccboard/issues) and see [[Troubleshooting]] for what to include.

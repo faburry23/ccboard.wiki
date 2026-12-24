@@ -2,7 +2,7 @@
 
 0.2.0-rc.1 is the only download so far. The code has moved on since, and this wiki describes the newer code. This page lists what is different, for when you update or build from source.
 
-The full list is the "Unreleased" section of the repository's [CHANGELOG.md](https://github.com/faburry23/ccboard/blob/dev/CHANGELOG.md).
+The full list is the "Unreleased" section of the repository's [CHANGELOG.md](https://github.com/faburry23/ccboard/blob/main/CHANGELOG.md).
 
 ## Do this once after you update
 
